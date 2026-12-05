@@ -24,3 +24,9 @@ Turn a target into a verified finding or a clean no-finding closeout. The kit fo
 ## Guardrails
 
 For authorized targets only. No mainnet exploitation. Model outputs are hypotheses until reproduced locally.
+
+## Worked example
+
+- [Ethereum worked example](examples/ethereum-worked-example/README.md)
+- [Case study](case-studies/closing-hunts-without-inflating-severity.md)
+- [Workshop outline](workshops/proof-first-research-outline.md)
