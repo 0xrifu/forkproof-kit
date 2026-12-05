@@ -25,3 +25,13 @@ Weak findings get dressed up as wins when coverage and limits stay vague. A mech
 ## Result
 
 The hunt closes honestly: filing-grade when impact is proven, closed when lanes are tested clean, and partial when material UNKNOWNs remain. Severity is written as prerequisites plus asset impact against the program table.
+
+## Sanitized result patterns
+
+Three recurring outcomes show why the gate matters:
+
+1. **Duplicate root cause.** A strengthened finding still closed as duplicate because an earlier report covered the same root cause. Lesson: dedup by root cause, not surface similarity, before filing.
+2. **Latent exposure.** A mechanism reproduced locally while live exposure measured zero. Lesson: severity follows proven prerequisites and live state, not code shape alone.
+3. **Payout gate miss.** A technically valid lane stayed unfiled because deposit, KYC, or identity-document gates blocked payout. Lesson: freeze payout gates before testing, not after finding a bug.
+
+Each pattern is recorded without unpatched target details. The evidence kept is the decision trail: scope, prerequisites, proof, duplicate check, and remaining UNKNOWNs.

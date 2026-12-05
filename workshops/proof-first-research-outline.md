@@ -25,3 +25,16 @@ Use the Ethereum worked example in `examples/ethereum-worked-example/`, then rep
 - Fork test outputs
 - Filing-gate verdicts
 - Feedback on missing fields or unclear steps
+
+## 90-minute schedule
+
+- 0–10 min: scope freeze and payout gates
+- 10–25 min: invariant map
+- 25–45 min: hypothesis ledger and kill criteria
+- 45–65 min: fork proof exercise
+- 65–80 min: filing gate and duplicate check
+- 80–90 min: closure ledger and feedback
+
+## Rubric
+
+A participant output passes when scope is frozen, invariants are explicit, every hypothesis has a kill criterion, proof reproduces locally, severity cites prerequisites and asset impact, and remaining UNKNOWNs are named.
