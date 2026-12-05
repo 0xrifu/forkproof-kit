@@ -30,3 +30,13 @@ For authorized targets only. No mainnet exploitation. Model outputs are hypothes
 - [Ethereum worked example](examples/ethereum-worked-example/README.md)
 - [Case study](case-studies/closing-hunts-without-inflating-severity.md)
 - [Workshop outline](workshops/proof-first-research-outline.md)
+
+## Templates
+
+- [Scope freeze](templates/scope-freeze.md)
+- [Invariant map](templates/invariant-map.md)
+- [Hypothesis ledger](templates/hypothesis-ledger.md)
+- [Filing gate](templates/filing-gate.md)
+- [Closure ledger](templates/closure-ledger.md)
+- [Report template](templates/report-template.md)
+- [Foundry PoC skeleton](foundry/test/ForkProofPoC.t.sol)
